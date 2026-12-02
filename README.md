@@ -4,8 +4,8 @@ Reusable agent skills distilled from projects I build and ship.
 
 ## Skills
 
-- [optimize-ai-delivery-cost](skills/optimize-ai-delivery-cost/SKILL.md) helps teams running iterative AI or multi-agent workflows reuse acceptance evidence and measure the cost of each accepted deliverable.
-- [review-project-document-logic](skills/review-project-document-logic/SKILL.md) helps independent reviewers check completion claims, project decisions, and governing rules for contradictions while work is still underway.
+- **Control token use during project execution.** Identify where AI workflows repeatedly load context or redo work, then measure the effect of changes to inputs, handoffs, and retries against the same acceptance criteria. [optimize-ai-delivery-cost](skills/optimize-ai-delivery-cost/SKILL.md)
+- **Review project documents for logical consistency.** Compare status claims with current decisions and rules. Document confirmed defects, ongoing work, and risks that still need evidence, then verify any authorized corrections. [review-project-document-logic](skills/review-project-document-logic/SKILL.md)
 
 ## Download
 
@@ -44,11 +44,11 @@ If a skill is missing, check that `SKILL.md` sits directly inside its skill fold
 
 ## Fictional examples
 
-### Review a change to a weekly report
+### Reduce repeated context in a weekly reporting workflow
 
-A weekly inventory report moves the totals column. The report's data and calculation are unchanged. The handoff records the changed column order, the prior acceptance record, and the result of a targeted layout check.
+Two agents reload the full inventory history each week, and a formatting retry reruns the data checks. Give each agent the current changes and the inputs it needs. If a retry only affects formatting, resume from the validated data and rerun the affected layout checks.
 
-**Verifiable output.** A handoff records the expected and observed header order (`Item, Total, Location`), matches the input and calculation revisions to the prior acceptance record, and links the current layout check.
+**Verifiable output.** A comparison of the original and revised runs links to their usage and check results. It shows cached and uncached input tokens and output tokens by stage, identifies which steps were reused or rerun, and records elapsed time, rework, and whether both reports met the same acceptance criteria.
 
 ### Check a rollout's completion claim
 
