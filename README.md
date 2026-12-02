@@ -9,11 +9,9 @@ Reusable agent skills distilled from projects I build and ship.
 
 ## Download
 
-1. Open [GitHub Releases](https://github.com/coryshipit/sun-is-building-skills/releases) and choose a version, such as `v0.1.0`.
+1. Open the [latest GitHub release](https://github.com/coryshipit/sun-is-building-skills/releases/latest).
 2. Under **Assets**, select **Source code (zip)** and extract the archive.
 3. Open the extracted `skills/` directory and choose one or both skill folders.
-
-While the repository is private, sign in to GitHub with an account that has repository access.
 
 ## Install in Cindy or Codex
 
@@ -55,3 +53,7 @@ Two agents reload the full inventory history each week, and a formatting retry r
 A rollout checklist says “Complete,” while the approved rollout plan requires a rollback rehearsal and the current rehearsal log says “Scheduled.”
 
 **Verifiable output.** A review finding cites the plan requirement and the two conflicting status entries. With an authorized correction, the checklist reads “In progress” and the rehearsal retains its scheduled status. The reviewer checks the revised checklist against both sources.
+
+## License
+
+Released under the [MIT License](LICENSE).
