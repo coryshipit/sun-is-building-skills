@@ -4,6 +4,7 @@ Reusable agent skills distilled from projects I build and ship.
 
 ## Skills
 
+- **Initialize project foundations.** Create or update a project's mission, technical context, roadmap, ignore rules, and Git attributes using the included guides. Existing decisions and rules are preserved. [project-init](skills/project-init/SKILL.md)
 - **Control token use during project execution.** Identify where AI workflows repeatedly load context or redo work, then measure the effect of changes to inputs, handoffs, and retries against the same acceptance criteria. [optimize-ai-delivery-cost](skills/optimize-ai-delivery-cost/SKILL.md)
 - **Review project documents for logical consistency.** Compare status claims with current decisions and rules. Document confirmed defects, ongoing work, and risks that still need evidence, then verify any authorized corrections. [review-project-document-logic](skills/review-project-document-logic/SKILL.md)
 
@@ -11,11 +12,11 @@ Reusable agent skills distilled from projects I build and ship.
 
 1. Open the [latest GitHub release](https://github.com/coryshipit/sun-is-building-skills/releases/latest).
 2. Under **Assets**, select **Source code (zip)** and extract the archive.
-3. Open the extracted `skills/` directory and choose one or both skill folders.
+3. Open the extracted `skills/` directory and choose the skill folders you want. Release archives contain the skills available in that release.
 
 ## Install in Cindy or Codex
 
-Copy each selected folder, including its `SKILL.md`, into one of these locations. Create the destination directory if needed.
+Copy each selected folder, including its `SKILL.md` and any accompanying references and metadata, into one of these locations. Create the destination directory if needed.
 
 | Scope | Destination |
 | --- | --- |
@@ -40,7 +41,15 @@ Open a new session in the target project, then check that the skills you copied 
 
 If a skill is missing, check that `SKILL.md` sits directly inside its skill folder under `.agents/skills/`, then reopen the session.
 
+To initialize a project in Cindy, select `/project-init` and describe the project. The skill uses its bundled guides to create the project documents and Git rules. In an existing project, it reads and updates the relevant files while preserving existing decisions and rules.
+
 ## Fictional examples
+
+### Establish a project foundation
+
+A new personal reading tracker will use a Python command-line interface and work offline. Its storage and testing approaches are still undecided.
+
+**Verifiable output.** The project has `docs/mission.md`, `docs/tech-stack.md`, `docs/roadmap.md`, `.gitignore`, and `.gitattributes`. The documents record the known choices and mark storage and testing as pending. The Git rules match the project and keep source files and configuration examples trackable.
 
 ### Reduce repeated context in a weekly reporting workflow
 
